@@ -39,7 +39,10 @@ render updates automatically.
 
 ## Exhibitions & Activities
 
-- (Scheduled) 11.10–11.22 《Grandeur Blooming Through Time》, Solo Exhibition, Suwon Municipal Buksuwon Exhibition Hall, Suwon
+- (Scheduled) 2026.12.15–12.27 《Being Together, Differently: An Experiment in Coexistence Without Erasing Differences》, Group Exhibition, 2026 Evo Media Residency Artists, Design Evo, Jeonju
+- (Scheduled) 2026.12.9–12.14 《Here and Now》, Annual Exhibition of Dongguk Buddhist Artists Association, Gallery Eun, Seoul
+- 2026.11.25–12.7 《Being Together, Differently: An Experiment in Coexistence Without Erasing Differences》, Group Exhibition, 2026 Evo Media Residency Artists, Look Inside Gallery, Seoul
+- 2026.11.10–11.22 《Grandeur Blooming Through Time》, Solo Exhibition, Suwon Municipal Buksuwon Exhibition Hall, Suwon
 - 2026.10.15-10.18 《2026 GOTAEK ART FESTA》, Imcheonggak House, Andong
 - 2026.7.26-8.22 《Mind, Rising》, Solo Exhibition, Dongtan Beodeunamu Craft, Hwaseong
 - 2026.7.17-7.19 《GAF Seoul Preview — Time Traveler Information Center》, Look Inside Gallery, Seoul
